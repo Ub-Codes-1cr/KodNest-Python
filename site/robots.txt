@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kodnest-python.pages.dev/sitemap.xml

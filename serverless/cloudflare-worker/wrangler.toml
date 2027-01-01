@@ -1,0 +1,6 @@
+name = "kodnest-python-api"
+main = "worker.js"
+compatibility_date = "2027-01-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://kodnest-python.pages.dev"
